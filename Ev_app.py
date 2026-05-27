@@ -80,8 +80,8 @@ else:
 
 
 # --- ZONE PRINCIPALE D'AFFICHAGE ---
-st.title("🕊️ Explorateur de Messages")
-st.markdown("---")
+st.title("🕊️ LES EVANGILES SELON LA PROPHÉTESSE BAGUE WLUNYO")
+st.markdown("--sommes-des-evangiles--")
 
 # Métadonnées en ligne (Composants natifs légers)
 meta_col1, meta_col2, meta_col3, meta_col4 = st.columns(4)
